@@ -81,7 +81,7 @@ format = '[ $user]($style)'
 [hostname]
 ssh_only = false
 disabled = false
-ssh_symbol = " 󰌘"
+ssh_symbol = " 󰌘 "
 format = '[@$hostname$ssh_symbol ]($style)'
 style = "bg:color_orange fg:color_fg0"
 
