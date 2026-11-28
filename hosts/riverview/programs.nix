@@ -29,4 +29,14 @@
   # shitty version of this https://github.com/nix-community/home-manager/issues/3447#issuecomment-1328294558
   environment.etc."xdg/autostart/solaar.desktop".source = (pkgs.solaar + "/share/applications/solaar.desktop");
 
+  # SSH Host Settings
+  programs.ssh = {
+    extraConfig = ''
+      Host central
+        Hostname 192.168.4.21
+        Port 22
+        User gibson
+    '';
+  };
+
 }

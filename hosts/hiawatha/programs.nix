@@ -41,4 +41,14 @@
   # Gphoto2 for mounting camera file system
   programs.gphoto2.enable = true;
 
+  # SSH Host Settings
+  programs.ssh = {
+    extraConfig = ''
+      Host central
+        Hostname 192.168.4.21
+        Port 22
+        User gibson
+    '';
+  };
+
 }
