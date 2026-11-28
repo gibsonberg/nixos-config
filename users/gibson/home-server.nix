@@ -9,7 +9,7 @@
   #######################################
 
   imports = [
-    ../../home/programs
+    ../../home/programs/server.nix
     ../../home/starship
     ../../home/neovim
   ];
