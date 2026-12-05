@@ -36,18 +36,11 @@
   networking.firewall.checkReversePath = "loose";
 
   # Services ###################################################################
-  services.tailscale.enable = true; # tailscale VPN
-  # TODO: follow issue at https://github.com/nixos/nixpkgs/issues/438765
-  #       comment out to test once resolved
-  #       remove once tailscale builds successfully with check phase
-  nixpkgs.overlays = [
-    (self: super: {
-      tailscale = super.tailscale.overrideAttrs (old: {
-        # This prevents the `checkPhase` (the test suite) from running.
-        doCheck = false;
-      });
-    })
-  ];
+  # Tailscale
+  services.tailscale = {
+    enable = true;
+    useRoutingFeatures = "server"; # Central will be used as exit node.
+  };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
