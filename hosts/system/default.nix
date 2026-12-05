@@ -34,10 +34,11 @@
     };
 
     consoleLogLevel = 3;
-    initrd = {
-      systemd.enable = true;
-      verbose = false;
-    };
+    # Supposedly, these initrd options were removed in 26.11.
+    #initrd = {
+    #  systemd.enable = true;
+    #  verbose = false;
+    #};
     kernelParams = [
       "quiet"
       "splash"

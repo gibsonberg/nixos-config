@@ -11,7 +11,7 @@
   home.packages = with pkgs; [
     gnomeExtensions.blur-my-shell
     gnomeExtensions.clipboard-indicator
-    gnomeExtensions.lock-keys
+    gnomeExtensions.lock-keys-2
     gnomeExtensions.dash-to-dock
     gnomeExtensions.solaar-extension
   ];
@@ -22,9 +22,9 @@
       disable-user-extensions = false;
       enabled-extensions = with pkgs.gnomeExtensions; [
         blur-my-shell.extensionUuid
-	clipboard-indicator.extensionUuid
-	lock-keys.extensionUuid
-	dash-to-dock.extensionUuid
+	      clipboard-indicator.extensionUuid
+      	lock-keys-2.extensionUuid
+	      dash-to-dock.extensionUuid
       ];
     };
     
