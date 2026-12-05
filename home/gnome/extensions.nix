@@ -37,6 +37,11 @@
       numlock-indicator = "when-active";
     };
     ### Blur My Shell
+    # I don't know how to properly define pipelines in nix so
+    # just make sure you manually update Liquid Glass
+    # settings as follows:
+    # - Luminosity > Shift Brightness = -0.50
+    # - Liquid Glass > Blur Radius = 10
     "org/gnome/shell/extensions/blur-my-shell/panel" = {
       blur = true;
       pipeline = "pipeline_liquid_glass";
