@@ -29,21 +29,56 @@
     };
     
     # Configure extensions
+    ### Lock Keys
     "org/gnome/shell/extensions/lockkeys" = {
       capslock-notification = "osd";
       capslock-indicator = "when-active";
       numlock-notification = "osd";
       numlock-indicator = "when-active";
     };
+    ### Blur My Shell
     "org/gnome/shell/extensions/blur-my-shell/panel" = {
-      blur = false;
+      blur = true;
+      pipeline = "pipeline_liquid_glass";
+      style-panel = 2; # Dark background
+      override-background = true; # Allow for line below
+      override-background-dynamically = true; # Panel becomes black when windows near
+      corner-radius = 15;
+      static-blur = false; # Ensure switching workspaces looks like it flows nicely
+      unblur-in-overview = true; # Fade liquid glass out in overview
     };
     "org/gnome/shell/extensions/blur-my-shell/dash-to-dock" = {
-      blur = false;
+      blur = true;
+      pipeline = "pipeline_liquid_glass";
+      style-dash-to-dock = 2;
+      static-blur = false;
     };
+    "org/gnome/shell/extensions/blur-my-shell/popup" = {
+      blur = true;
+      pipeline = "pipeline_liquid_glass";
+      style-popup = 2;
+      static-blur = false;
+    };
+    "org/gnome/shell/extensions/blur-my-shell/appfolder" = {
+      blur = true;
+      pipeline = "pipeline_liquid_glass";
+      blur-behind-folders = false;
+    };
+    "org/gnome/shell/extensions/blur-my-shell/overview" = {
+      pipeline = "pipeline_default";
+    };
+    # Old BMS config
+    #"org/gnome/shell/extensions/blur-my-shell/panel" = {
+    #  blur = false;
+    #};
+    #"org/gnome/shell/extensions/blur-my-shell/dash-to-dock" = {
+    #  blur = false;
+    #};
+    ### Dash to Dock
     "org/gnome/shell/extensions/dash-to-dock" = {
-      custom-background-color = true;
-      background-color = "rgb(0,0,0)";
+    # Turning off the below options for liquid glass aesthetic
+    #  custom-background-color = true;
+    #  background-color = "rgb(0,0,0)";
       click-action = "previews";
       show-mounts = false;
     }; 
