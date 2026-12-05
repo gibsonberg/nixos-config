@@ -34,9 +34,9 @@
       # Set apps pinned to dash
       favorite-apps = [
         "zen.desktop"
-	"org.gnome.Nautilus.desktop"
-	"net.nokyan.Resources.desktop"
-	"dev.deedles.Trayscale.desktop"
+	      "org.gnome.Nautilus.desktop"
+	      "org.gnome.Resources.desktop"
+	      "dev.deedles.Trayscale.desktop"
       ];
     };
 
