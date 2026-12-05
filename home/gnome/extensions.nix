@@ -30,19 +30,22 @@
     
     # Configure extensions
     "org/gnome/shell/extensions/lockkeys" = {
-      style = "show-hide";
+      capslock-notification = "osd";
+      capslock-indicator = "when-active";
+      numlock-notification = "osd";
+      numlock-indicator = "when-active";
     };
     "org/gnome/shell/extensions/blur-my-shell/panel" = {
       blur = false;
     };
     "org/gnome/shell/extensions/blur-my-shell/dash-to-dock" = {
-    blur = false;
+      blur = false;
     };
     "org/gnome/shell/extensions/dash-to-dock" = {
-    custom-background-color = true;
-    background-color = "rgb(0,0,0)";
-    click-action = "previews";
-    show-mounts = false;
+      custom-background-color = true;
+      background-color = "rgb(0,0,0)";
+      click-action = "previews";
+      show-mounts = false;
     }; 
   };
 }
